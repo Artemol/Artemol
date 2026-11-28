@@ -44,9 +44,9 @@ Here are some ideas to get you started:
 
 ## 💬WakaTime Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C090%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C091%20hrs%2013%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-175%20hrs%2040%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-176%20hrs%2012%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -75,40 +75,40 @@ Sunday                   1101 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Python                   2 hrs 55 mins       █████████████████░░░░░░░░   67.10 % 
-Markdown                 49 mins             █████░░░░░░░░░░░░░░░░░░░░   18.91 % 
-Git Config               19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
-YAML                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+Python                   2 hrs 55 mins       ███████████████████░░░░░░   74.77 % 
+Markdown                 23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+Git Config               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 % 
+YAML                     15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
+Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 21 mins       █████████████████████████   100.00 % 
+Claude Code              3 hrs 55 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      3 hrs 4 mins        ██████████████████░░░░░░░   70.57 % 
-Linux                    1 hr 17 mins        ███████░░░░░░░░░░░░░░░░░░   29.43 % 
+Mac                      3 hrs 4 mins        ████████████████████░░░░░   78.63 % 
+Linux                    50 mins             █████░░░░░░░░░░░░░░░░░░░░   21.37 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 21 mins (100.0%)
+⏱ AI Coding Time: 3 hrs 55 mins (100.0%)
 
-✍️ 2,314 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,223 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 2,365,716 Input Tokens, 470,936 Output Tokens
+🔤 1,701,460 Input Tokens, 448,217 Output Tokens
 
-💵 $33.09 Estimated AI Cost This Week
+💵 $28.44 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 69 AI Prompts
+🧠 4 AI Sessions, 57 AI Prompts
 
-Opus                     2,345 lines         █████████████████████████   100.00 % 
+Opus                     2,254 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,857 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
+📚 Verbose Prompter — average 2,956 characters per prompt
+🔁 Iterative Prompter — average 14 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -125,5 +125,5 @@ C++                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 27/11/2026 18:38:20 UTC
+ Last Updated on 28/11/2026 18:38:05 UTC
 <!--END_SECTION:waka-->
