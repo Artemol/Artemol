@@ -75,40 +75,39 @@ Sunday                   1101 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Python                   2 hrs 55 mins       ███████████████████░░░░░░   74.77 % 
-Markdown                 23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
-Git Config               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 % 
-YAML                     15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
+Python                   2 hrs 55 mins       ████████████████████░░░░░   81.10 % 
+Markdown                 23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.95 % 
+YAML                     15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.20 % 
+Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 55 mins       █████████████████████████   100.00 % 
+Claude Code              3 hrs 36 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      3 hrs 4 mins        ████████████████████░░░░░   78.63 % 
-Linux                    50 mins             █████░░░░░░░░░░░░░░░░░░░░   21.37 % 
+Mac                      3 hrs 4 mins        █████████████████████░░░░   85.29 % 
+Linux                    31 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 55 mins (100.0%)
+⏱ AI Coding Time: 3 hrs 36 mins (100.0%)
 
-✍️ 2,223 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,190 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 1,701,460 Input Tokens, 448,217 Output Tokens
+🔤 1,560,750 Input Tokens, 426,729 Output Tokens
 
-💵 $28.44 Estimated AI Cost This Week
+💵 $26.98 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 57 AI Prompts
+🧠 3 AI Sessions, 53 AI Prompts
 
-Opus                     2,254 lines         █████████████████████████   100.00 % 
+Opus                     2,221 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,956 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
+📚 Verbose Prompter — average 2,315 characters per prompt
+🔁 Iterative Prompter — average 18 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -125,5 +124,5 @@ C++                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 18:37:55 UTC
+ Last Updated on 30/11/2026 18:41:02 UTC
 <!--END_SECTION:waka-->
