@@ -44,9 +44,9 @@ Here are some ideas to get you started:
 
 ## 💬WakaTime Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C094%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C094%20hrs%2023%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-180%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-180%20hrs%2032%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -96,19 +96,19 @@ Linux                    5 hrs 10 mins       ███████████�
 
 ✍️ 4,893 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 2,104,901 Input Tokens, 367,267 Output Tokens
+🔤 2,081,257 Input Tokens, 359,934 Output Tokens
 
-💵 $28.38 Estimated AI Cost This Week
+💵 $27.90 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 82 AI Prompts
+🧠 7 AI Sessions, 81 AI Prompts
 
 Opus                     4,896 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,080 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
+📚 Verbose Prompter — average 2,105 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -125,5 +125,5 @@ C++                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 18:39:50 UTC
+ Last Updated on 05/12/2026 18:38:09 UTC
 <!--END_SECTION:waka-->
