@@ -44,9 +44,9 @@ Here are some ideas to get you started:
 
 ## 💬WakaTime Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C095%20hrs%2044%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C097%20hrs%2053%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-182%20hrs%2017%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-184%20hrs%2016%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -75,44 +75,46 @@ Sunday                   1160 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Markdown                 3 hrs 30 mins       █████████████░░░░░░░░░░░░   50.37 % 
-Other                    2 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   35.23 % 
-Python                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
-JSON                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
-YAML                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
+Markdown                 9 hrs 34 mins       ███████████████░░░░░░░░░░   58.29 % 
+Other                    3 hrs 29 mins       █████░░░░░░░░░░░░░░░░░░░░   21.26 % 
+Python                   1 hr 51 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.34 % 
+Typst                    24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
+YAML                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 51 mins       ██████████████░░░░░░░░░░░   55.34 % 
-Antigravity CLI          3 hrs 4 mins        ███████████░░░░░░░░░░░░░░   44.19 % 
-VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+Claude Code              11 hrs 5 mins       █████████████████░░░░░░░░   67.53 % 
+Antigravity CLI          4 hrs 39 mins       ███████░░░░░░░░░░░░░░░░░░   28.35 % 
+VS Code                  35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
+Zed                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    6 hrs 31 mins       ███████████████████████░░   93.70 % 
-Mac                      26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
+Linux                    12 hrs 54 mins      ████████████████████░░░░░   78.64 % 
+Mac                      3 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   21.36 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 56 mins (99.53%)
+⏱ AI Coding Time: 15 hrs 44 mins (95.88%)
 
-✍️ 7,371 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 15,295 lines written by AI, 32 lines written by hand (99.79% AI-written)
 
-🔤 2,932,927 Input Tokens, 555,310 Output Tokens
+🔤 8,202,259 Input Tokens, 1,263,817 Output Tokens
 
-💵 $40.60 Estimated AI Cost This Week
+💵 $96.22 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 111 AI Prompts
+🧠 38 AI Sessions, 218 AI Prompts
 
-Opus                     7,374 lines         █████████████████████████   100.00 % 
+Opus                     15,299 lines        █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,709 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🤖 AI-Driven — 99.79% of written lines came from AI
+📄 Detailed Prompter — average 1,480 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0.31% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -128,5 +130,5 @@ C++                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 18:38:42 UTC
+ Last Updated on 09/12/2026 18:39:21 UTC
 <!--END_SECTION:waka-->
