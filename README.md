@@ -75,42 +75,41 @@ Sunday                   1161 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Markdown                 2 hrs 22 mins       █████████████░░░░░░░░░░░░   52.38 % 
-Other                    54 mins             █████░░░░░░░░░░░░░░░░░░░░   19.88 % 
-Nix                      51 mins             █████░░░░░░░░░░░░░░░░░░░░   18.86 % 
-YAML                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.15 % 
-Typst                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
+Markdown                 1 hr 7 mins         ████████████████░░░░░░░░░   63.91 % 
+Nix                      26 mins             ██████░░░░░░░░░░░░░░░░░░░   24.65 % 
+YAML                     10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
+Python                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 23 mins       ████████████████████████░   96.44 % 
-Antigravity CLI          5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
-VS Code                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
+Claude Code              1 hr 43 mins        ████████████████████████░   97.99 % 
+Antigravity CLI          2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
 
 💻 Operating System: 
-Linux                    3 hrs 37 mins       ████████████████████░░░░░   79.68 % 
-Mac                      55 mins             █████░░░░░░░░░░░░░░░░░░░░   20.32 % 
+Linux                    1 hr 19 mins        ███████████████████░░░░░░   75.35 % 
+Mac                      26 mins             ██████░░░░░░░░░░░░░░░░░░░   24.65 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 32 mins (100.0%)
+⏱ AI Coding Time: 1 hr 45 mins (100.0%)
 
-✍️ 3,714 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,600 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 2,002,266 Input Tokens, 387,324 Output Tokens
+🔤 1,089,276 Input Tokens, 138,799 Output Tokens
 
-💵 $24.85 Estimated AI Cost This Week
+💵 $10.37 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 59 AI Prompts
+🧠 4 AI Sessions, 25 AI Prompts
 
-Opus                     3,716 lines         █████████████████████████   100.00 % 
+Opus                     1,602 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,051 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📄 Detailed Prompter — average 707 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -127,5 +126,5 @@ C++                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 18:38:46 UTC
+ Last Updated on 17/12/2026 18:38:15 UTC
 <!--END_SECTION:waka-->
