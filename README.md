@@ -51,21 +51,21 @@ Here are some ideas to get you started:
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                693 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
-🌆 Daytime                2555 commits        █████████░░░░░░░░░░░░░░░░   34.09 % 
-🌃 Evening                1384 commits        █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
-🌙 Night                  2862 commits        ██████████░░░░░░░░░░░░░░░   38.19 % 
+🌞 Morning                693 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
+🌆 Daytime                2556 commits        █████████░░░░░░░░░░░░░░░░   34.08 % 
+🌃 Evening                1387 commits        █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
+🌙 Night                  2863 commits        ██████████░░░░░░░░░░░░░░░   38.18 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1173 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
-Tuesday                  1333 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.79 % 
-Wednesday                902 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
-Thursday                 886 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.82 % 
-Friday                   927 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
-Saturday                 1040 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
-Sunday                   1233 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.45 % 
+Monday                   1175 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.67 % 
+Tuesday                  1333 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.78 % 
+Wednesday                902 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
+Thursday                 886 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
+Friday                   928 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+Saturday                 1041 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
+Sunday                   1234 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.46 % 
 ```
 
 
@@ -75,55 +75,34 @@ Sunday                   1233 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Markdown                 1 hr 7 mins         █████████████████████░░░░   84.82 % 
-YAML                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
-Python                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Typst                    49 mins             █████████████████████████   98.47 % 
+Nix                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
 
 🔥 Editors: 
-Claude Code              1 hr 17 mins        ████████████████████████░   97.34 % 
-Antigravity CLI          2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
+VS Code                  50 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    1 hr 19 mins        █████████████████████████   100.00 % 
+Mac                      50 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 19 mins (100.0%)
-
-✍️ 1,587 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 960,342 Input Tokens, 117,329 Output Tokens
-
-💵 $8.84 Estimated AI Cost This Week
-
-🧠 3 AI Sessions, 18 AI Prompts
-
-Opus                     1,587 lines         █████████████████████████   100.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 961 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-Python                   8 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-Go                       6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
-Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
-HTML                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
-C++                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+Python                   8 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.59 % 
+ShaderLab                7 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.14 % 
+Go                       6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
+Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
+C++                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
 ```
 
 
 
 
- Last Updated on 19/12/2026 21:39:29 UTC
+ Last Updated on 20/12/2026 21:54:38 UTC
 <!--END_SECTION:waka-->
