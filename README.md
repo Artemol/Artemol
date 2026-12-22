@@ -52,20 +52,20 @@ Here are some ideas to get you started:
 
 ```text
 🌞 Morning                693 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
-🌆 Daytime                2556 commits        █████████░░░░░░░░░░░░░░░░   34.08 % 
-🌃 Evening                1387 commits        █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
-🌙 Night                  2863 commits        ██████████░░░░░░░░░░░░░░░   38.18 % 
+🌆 Daytime                2557 commits        █████████░░░░░░░░░░░░░░░░   34.09 % 
+🌃 Evening                1388 commits        █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
+🌙 Night                  2863 commits        ██████████░░░░░░░░░░░░░░░   38.17 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1175 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.67 % 
-Tuesday                  1333 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.78 % 
+Monday                   1175 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
+Tuesday                  1335 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.80 % 
 Wednesday                902 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
 Thursday                 886 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
 Friday                   928 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
 Saturday                 1041 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
-Sunday                   1234 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.46 % 
+Sunday                   1234 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.45 % 
 ```
 
 
@@ -75,20 +75,38 @@ Sunday                   1234 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Typst                    49 mins             █████████████████████████   98.47 % 
-Nix                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
+Typst                    2 hrs 7 mins        ██████████████████░░░░░░░   72.68 % 
+Markdown                 30 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
+Nix                      17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.11 % 
 
 🔥 Editors: 
-VS Code                  50 mins             █████████████████████████   100.00 % 
+VS Code                  2 hrs 8 mins        ██████████████████░░░░░░░   73.12 % 
+Claude Code              47 mins             ███████░░░░░░░░░░░░░░░░░░   26.88 % 
 
 💻 Operating System: 
-Mac                      50 mins             █████████████████████████   100.00 % 
+Mac                      2 hrs 55 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 49 mins (28.23%)
+
+✍️ 3 lines written by AI, 323 lines written by hand (0.92% AI-written)
+
+🔤 256,295 Input Tokens, 20,572 Output Tokens
+
+💵 $2.16 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 13 AI Prompts
+
+Opus                     4 lines             █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.92% of written lines came from AI
+📝 Concise Prompter — average 40 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🔍 Hands-On Reviewer — 99.05% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -104,5 +122,5 @@ C++                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 01:00:43 UTC
+ Last Updated on 22/12/2026 23:30:46 UTC
 <!--END_SECTION:waka-->
