@@ -75,37 +75,37 @@ Sunday                   1116 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Typst                    1 hr 17 mins        ███████████████░░░░░░░░░░   60.95 % 
-Markdown                 32 mins             ██████░░░░░░░░░░░░░░░░░░░   25.75 % 
-Nix                      16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
+Typst                    1 hr 17 mins        ████████████████░░░░░░░░░   62.22 % 
+Markdown                 30 mins             ██████░░░░░░░░░░░░░░░░░░░   24.20 % 
+Nix                      16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
 
 🔥 Editors: 
-VS Code                  1 hr 17 mins        ███████████████░░░░░░░░░░   60.95 % 
-Claude Code              49 mins             ██████████░░░░░░░░░░░░░░░   39.05 % 
+VS Code                  1 hr 17 mins        ████████████████░░░░░░░░░   62.22 % 
+Claude Code              47 mins             █████████░░░░░░░░░░░░░░░░   37.78 % 
 
 💻 Operating System: 
-Mac                      2 hrs 7 mins        █████████████████████████   100.00 % 
+Mac                      2 hrs 4 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 52 mins (40.9%)
+⏱ AI Coding Time: 49 mins (39.67%)
 
 ✍️ 3 lines written by AI, 201 lines written by hand (1.47% AI-written)
 
-🔤 401,695 Input Tokens, 24,833 Output Tokens
+🔤 256,295 Input Tokens, 20,572 Output Tokens
 
-💵 $2.92 Estimated AI Cost This Week
+💵 $2.16 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 16 AI Prompts
+🧠 2 AI Sessions, 13 AI Prompts
 
 Opus                     4 lines             █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 1.47% of written lines came from AI
-📝 Concise Prompter — average 39 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📝 Concise Prompter — average 40 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🔍 Hands-On Reviewer — 98.57% of changed lines were hand-edited
 ```
 
@@ -122,5 +122,5 @@ C++                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 22:38:17 UTC
+ Last Updated on 29/12/2026 02:05:43 UTC
 <!--END_SECTION:waka-->
