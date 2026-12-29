@@ -75,38 +75,19 @@ Sunday                   1116 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Typst                    1 hr 17 mins        ████████████████░░░░░░░░░   62.22 % 
-Markdown                 30 mins             ██████░░░░░░░░░░░░░░░░░░░   24.20 % 
-Nix                      16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  1 hr 17 mins        ████████████████░░░░░░░░░   62.22 % 
-Claude Code              47 mins             █████████░░░░░░░░░░░░░░░░   37.78 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      2 hrs 4 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 49 mins (39.67%)
-
-✍️ 3 lines written by AI, 201 lines written by hand (1.47% AI-written)
-
-🔤 256,295 Input Tokens, 20,572 Output Tokens
-
-💵 $2.16 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 13 AI Prompts
-
-Opus                     4 lines             █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 1.47% of written lines came from AI
-📝 Concise Prompter — average 40 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 98.57% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -122,5 +103,5 @@ C++                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 02:05:43 UTC
+ Last Updated on 29/12/2026 23:56:08 UTC
 <!--END_SECTION:waka-->
